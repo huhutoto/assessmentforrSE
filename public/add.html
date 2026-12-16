@@ -1,47 +1,57 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <meta http-equiv="Content-Security-Policy" content="script-src 'self';" />
     <link rel="stylesheet" href="css/style.css" />
-    <title>VSCode Extension Catalogue</title>
+    <title>Pokémon Newsletter</title>
     <link rel="manifest" href="manifest.json" />
-    <link rel="icon" type="image/x-icon" href="images\favicon.png" />
-    <meta name="theme-color" content="#14E6DD" />
-</head>
+    <link rel="icon" type="image/png" href="images/pokemon-pokeball-logo.png" />
+    <meta name="theme-color" content="#FFCB05" />
+  </head>
 
-<body>
+  <body>
     <main>
-        <nav>
-            <img src="images\logo.png" alt="VSCode Extensions site logo." />
-            <h1>VSCode Extensions</h1>
-            <ul class="topnav">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="#">Add me</a></li>
-                <li><a href="about.html">About</a></li>
-            </ul>
-        </nav>
-        <div class="container">
-            <form action="/add.html" method="POST" class="box">
-                <div>
-                    <label class="form-label">Email address</label>
-                    <input name="email" type="email" class="form-control" id="email"
-                        pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2, 4}$" placeholder="name@example.com">
-                </div>
-                <div>
-                    <label class="form-label">Name</label>
-                    <textarea class="form-control" name="name" id="name" rows="1"></textarea>
-                </div>
-                <br />
-                <div>
-                    <button type="submit" class="btn">Submit</button>
-                </div>
-            </form>
-        </div>
-    </main>
-</body>
+      <nav>
+        <img
+          src="images/pokemon-pokeball-logo.png"
+          alt="Pokémon Catalogue Logo"
+        />
 
+        <a href="index.html">Pokémon Home</a>
+        <a href="add.html">Join Mailing List</a>
+        <a href="about.html">About Pokémon</a>
+      </nav>
+      <div class="container">
+        <form action="/add.html" method="POST" class="box">
+          <div>
+            <label class="form-label">Email address</label>
+            <input
+              name="email"
+              type="email"
+              class="form-control"
+              id="email"
+              pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2, 4}$"
+              placeholder="name@example.com"
+            />
+          </div>
+          <div>
+            <label class="form-label">Name</label>
+            <textarea
+              class="form-control"
+              name="name"
+              id="name"
+              rows="1"
+            ></textarea>
+          </div>
+          <br />
+          <div>
+            <button type="submit" class="btn">Submit</button>
+          </div>
+        </form>
+      </div>
+    </main>
+  </body>
 </html>

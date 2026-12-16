@@ -1,26 +1,72 @@
 [
-{
-"extID":1,
-"name":"Render CR LF",
-"hyperlink":"https://marketplace.visualstudio.com/items?itemName=medo64.render-crlf",
-"about":"Displays the line ending symbol and optionally extra whitespace when 'Render whitespace' is turned on.",
-"image":"https://medo64.gallerycdn.vsassets.io/extensions/medo64/render-crlf/1.7.1/1689315206970/Microsoft.VisualStudio.Services.Icons.Default",
-"language":"#BASH"
-},
-{
-"extID":2,
-"name":"Start GIT BASH",
-"hyperlink":"https://marketplace.visualstudio.com/items?itemName=McCarter.start-git-bash",
-"about":"Adds a bash command to VSCode that allows you to start git-bash in the current workspace's root folder.",
-"image":"https://mccarter.gallerycdn.vsassets.io/extensions/mccarter/start-git-bash/1.2.1/1499505567572/Microsoft.VisualStudio.Services.Icons.Default",
-"language":"#BASH"
-},
-{
-"extID":3,
-"name":"SQLite3 Editor",
-"hyperlink":"https://marketplace.visualstudio.com/items?itemName=yy0931.vscode-sqlite3-editor",
-"about":"Edit SQLite3 files like you would in spreadsheet applications.",
-"image":"https://yy0931.gallerycdn.vsassets.io/extensions/yy0931/vscode-sqlite3-editor/1.0.85/1690893830873/Microsoft.VisualStudio.Services.Icons.Default",
-"language":"SQL"
-}
+  {
+    "pokemonID": 1,
+    "name": "Pikachu",
+    "type": "Electric",
+    "about": "The Mouse Pokemon",
+    "image": "images/PIKACHU.png"
+  },
+  {
+    "pokemonID": 2,
+    "name": "Charmander",
+    "type": "Fire",
+    "about": "The Lizard Pokemon",
+    "image": "images/CHARMANDER.png"
+  },
+  {
+    "pokemonID": 3,
+    "name": "Squirtle",
+    "type": "Water",
+    "about": "The Tiny Turtle Pokemon",
+    "image": "images/SQUIRTLE.png"
+  },
+  {
+    "pokemonID": 4,
+    "name": "Bulbasaur",
+    "type": "Grass",
+    "about": "The Seed Pokemon",
+    "image": "images/BULBASAUR.png"
+  },
+  {
+    "pokemonID": 5,
+    "name": "Pidgeot",
+    "type": "Flying",
+    "about": "The Bird Pokemon",
+    "image": "images/PIDGEOT.png"
+  },
+  {
+    "pokemonID": 6,
+    "name": "Eevee",
+    "type": "Normal",
+    "about": "The Evolution Pokemon",
+    "image": "images/EEVEE.PNG"
+  },
+  {
+    "pokemonID": 8,
+    "name": "Machop",
+    "type": "Fighting",
+    "about": "The Superpower Pokemon",
+    "image": "images/MACHOP.PNG"
+  },
+  {
+    "pokemonID": 9,
+    "name": "Ekans",
+    "type": "Poison",
+    "about": "The Snake Pokemon",
+    "image": "images/EKANS.PNG"
+  },
+  {
+    "pokemonID": 10,
+    "name": "Sandshrew",
+    "type": "Ground",
+    "about": "The Mouse Pokemon",
+    "image": "images/SANDSHREW.PNG"
+  },
+  {
+    "pokemonID": 11,
+    "name": "Abra",
+    "type": "Psychic",
+    "about": "The Psi Pokemon",
+    "image": "images/ABRA.PNG"
+  }
 ]

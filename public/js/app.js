@@ -10,24 +10,48 @@ fetch("./frontEndData.json")
     console.log("error: " + err);
   });
 function appendData(data) {
-  data.forEach(({ name, image, hyperlink, about, language } = rows) => {
+  let result = "";
+
+  data.forEach(function (item) {
     result += `
-        <div class="card">
-        <img class="card-image" src="${image}" alt="Product image for the ${name} VSCode extension."/>
-        <h1 class="card-name">${name}</h1>
-        <p class="card-about">${about}</p>
-        <a class="card-link" href="${hyperlink}"><button class="btn">Read More</button></a>
-        </div>
+            <div class="card">
+
+                <img class="card-image"
+                     src="${item.image}"
+                     alt="${item.name}">
+
+                <h1 class="card-name">${item.name}</h1>
+
+                <p class="card-about">${item.about}</p>
+
+            </div>
         `;
   });
+
   document.querySelector(".container").innerHTML = result;
 }
 
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", function () {
     navigator.serviceWorker
-      .register("js/serviceworker.js")
+      .register("/serviceworker.js")
       .then((res) => console.log("service worker registered"))
       .catch((err) => console.log("service worker not registered", err));
   });
 }
+
+// SEARCH FUNCTIONALITY
+document.getElementById("searchInput").addEventListener("input", function () {
+  let search = this.value.toLowerCase();
+  let cards = document.querySelectorAll(".card");
+
+  cards.forEach(function (card) {
+    let name = card.querySelector(".card-name").textContent.toLowerCase();
+
+    if (name.includes(search)) {
+      card.style.display = "";
+    } else {
+      card.style.display = "none";
+    }
+  });
+});
